@@ -61,47 +61,10 @@ The elementary quadratic-transformation identity (DLMF 15.8.13, Proposition 4.2)
 │   ├── fig8_2d_filter.png
 │   ├── fig9_seismic.png
 │   └── fig10_power_quality.png
-├── ft_check_table.tex             # Generated Table 3 LaTeX fragment
-├── fde_rates.tex                  # Generated Table 9 LaTeX fragment
 ├── requirements.txt               # Verified Python dependencies
-├── .gitignore
 └── README.md
 ```
 
----
-
-## Reproducibility & Environment
-
-Tested with **Python 3.12** using:
-
-```bash
-git clone https://github.com/j-abhishek26/fractional-bessel-wavelet.git
-cd fractional-bessel-wavelet
-pip install -r requirements.txt
-```
-
-Run from the repository root:
-
-```bash
-# 1. Exact vs. quadrature vs. asymptotic 3F1 / withdrawn 3F2 Fourier checks (Table 3)
-python code/ft_check.py
-
-# 2. Analytic Caputo derivative verification (Table 8)
-python code/caputo_verify.py
-
-# 3. Genuine Caputo BVP collocation solver (writes fde_results.json used by Fig. 8, plus Table 9)
-python code/fde_collocation.py
-
-# 4. Regenerate Figs. 1, 3–6, 9, 10 and compute Tables 4 & 6 (Fig. 2 & Fig. 7 are unchanged)
-python code/regenerate_figures.py
-
-# 5. Real IXI T1-weighted MRI benchmark (streams 12 volumes from the public IXI archive)
-python code/mri_experiment.py --download-ixi 12
-```
-
-*(Step 4 keeps existing `figures/fig2_3d_surface.png` and `figures/fig8_2d_filter.png` untouched. Step 5 requires network access to stream from the public IXI archive; see Data Attribution below.)*
-
----
 
 ## Figures (Manuscript Numbering)
 
