@@ -1,0 +1,343 @@
+{
+  "n_tune_subjects": 2,
+  "n_test_subjects": 10,
+  "n_test_slices": 77,
+  "step": 6,
+  "noise_levels": [
+    0.03,
+    0.05,
+    0.09
+  ],
+  "bm3d_available": true,
+  "volumes": [
+    {
+      "file": "IXI002-Guys-0828-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.938,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI012-HH-1211-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.938,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI013-HH-1212-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.938,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI014-HH-1236-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.938,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI015-HH-1258-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.938,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI016-Guys-0697-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.938,
+        0.937,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI017-Guys-0698-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.937,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI019-Guys-0702-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.938,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI020-Guys-0700-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        140
+      ],
+      "zooms_mm": [
+        0.937,
+        0.938,
+        1.2
+      ],
+      "n_slices": 7
+    },
+    {
+      "file": "IXI021-Guys-0703-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "zooms_mm": [
+        0.937,
+        0.938,
+        1.2
+      ],
+      "n_slices": 8
+    },
+    {
+      "file": "IXI022-Guys-0701-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        140
+      ],
+      "zooms_mm": [
+        0.937,
+        0.937,
+        1.2
+      ],
+      "n_slices": 7
+    },
+    {
+      "file": "IXI023-Guys-0699-T1.nii.gz",
+      "shape": [
+        256,
+        256,
+        130
+      ],
+      "zooms_mm": [
+        0.938,
+        0.938,
+        1.2
+      ],
+      "n_slices": 7
+    }
+  ],
+  "tuned_configs": {
+    "0.03|Proposed": {
+      "cfg": {
+        "nu": 1.0,
+        "k": 0.8,
+        "sc": 0.2
+      },
+      "tune_psnr": 26.811137986305457,
+      "tune_s": 3.58
+    },
+    "0.03|Bessel (classical)": {
+      "cfg": {
+        "k": 0.8,
+        "sc": 0.2
+      },
+      "tune_psnr": 30.014961441383676,
+      "tune_s": 0.66
+    },
+    "0.03|db4": {
+      "cfg": {
+        "k": 1.0
+      },
+      "tune_psnr": 30.162482181471017,
+      "tune_s": 0.09
+    },
+    "0.03|sym8": {
+      "cfg": {
+        "k": 1.0
+      },
+      "tune_psnr": 30.217081497907127,
+      "tune_s": 0.1
+    },
+    "0.03|NLM": {
+      "cfg": {
+        "h": 0.8
+      },
+      "tune_psnr": 30.848357230663485,
+      "tune_s": 1.17
+    },
+    "0.03|Anisotropic diff.": {
+      "cfg": {
+        "n": 5,
+        "kappa": 0.5
+      },
+      "tune_psnr": 30.38275037611674,
+      "tune_s": 1.16
+    },
+    "0.03|BM3D": {
+      "cfg": {
+        "f": 1.2
+      },
+      "tune_psnr": 31.356496726734505,
+      "tune_s": 27.66
+    },
+    "0.05|Proposed": {
+      "cfg": {
+        "nu": 1.0,
+        "k": 0.8,
+        "sc": 0.2
+      },
+      "tune_psnr": 23.35606705404096,
+      "tune_s": 3.47
+    },
+    "0.05|Bessel (classical)": {
+      "cfg": {
+        "k": 0.8,
+        "sc": 0.2
+      },
+      "tune_psnr": 26.04050556731732,
+      "tune_s": 0.66
+    },
+    "0.05|db4": {
+      "cfg": {
+        "k": 1.0
+      },
+      "tune_psnr": 26.123330763738014,
+      "tune_s": 0.06
+    },
+    "0.05|sym8": {
+      "cfg": {
+        "k": 1.0
+      },
+      "tune_psnr": 26.17301746565407,
+      "tune_s": 0.09
+    },
+    "0.05|NLM": {
+      "cfg": {
+        "h": 0.8
+      },
+      "tune_psnr": 26.739116358463825,
+      "tune_s": 1.24
+    },
+    "0.05|Anisotropic diff.": {
+      "cfg": {
+        "n": 5,
+        "kappa": 0.5
+      },
+      "tune_psnr": 26.34497052399552,
+      "tune_s": 1.15
+    },
+    "0.05|BM3D": {
+      "cfg": {
+        "f": 1.0
+      },
+      "tune_psnr": 27.185607679212833,
+      "tune_s": 24.19
+    },
+    "0.09|Proposed": {
+      "cfg": {
+        "nu": 1.0,
+        "k": 0.8,
+        "sc": 0.2
+      },
+      "tune_psnr": 19.6035045758084,
+      "tune_s": 3.54
+    },
+    "0.09|Bessel (classical)": {
+      "cfg": {
+        "k": 1.2,
+        "sc": 0.2
+      },
+      "tune_psnr": 21.470031710438555,
+      "tune_s": 0.67
+    },
+    "0.09|db4": {
+      "cfg": {
+        "k": 1.0
+      },
+      "tune_psnr": 21.357361789516787,
+      "tune_s": 0.07
+    },
+    "0.09|sym8": {
+      "cfg": {
+        "k": 1.0
+      },
+      "tune_psnr": 21.389865599997343,
+      "tune_s": 0.1
+    },
+    "0.09|NLM": {
+      "cfg": {
+        "h": 0.6
+      },
+      "tune_psnr": 21.866610790186527,
+      "tune_s": 1.3
+    },
+    "0.09|Anisotropic diff.": {
+      "cfg": {
+        "n": 5,
+        "kappa": 0.5
+      },
+      "tune_psnr": 21.644664258026015,
+      "tune_s": 1.2
+    },
+    "0.09|BM3D": {
+      "cfg": {
+        "f": 1.0
+      },
+      "tune_psnr": 22.202631027437192,
+      "tune_s": 25.03
+    }
+  }
+}

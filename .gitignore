@@ -1,0 +1,24 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw neuroimaging archives / volumes (download from IXI under CC BY-SA 3.0)
+ixi_t1/
+*.nii
+*.nii.gz
+*.tar
+*.tar.gz
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
